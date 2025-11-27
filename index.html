@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>个人记账</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+    <style>
+      :root { --color-primary:#4CA1FF; --color-secondary:#5BC59E; --color-accent:#FF6B6B; --bg:#F3F7FB; --text:#1f2937; --muted:#6b7280 }
+      html,body,#app { height:100%; }
+      body { margin:0; background:radial-gradient(1200px 600px at 10% -10%, #eaf3ff, transparent), radial-gradient(1000px 500px at 100% 0, #e8fff4, transparent), var(--bg); color:var(--text); font-family: Roboto, system-ui, -apple-system, Segoe UI, Helvetica, Arial, "PingFang SC", "Microsoft Yahei", sans-serif; }
+      .el-button { transition: transform .15s ease, filter .15s ease }
+      .el-button:hover { transform: scale(1.02); filter: brightness(1.05) }
+      .el-card { transition: box-shadow .2s ease, transform .2s ease; border-radius:14px }
+      .el-card:hover { box-shadow: 0 12px 32px rgba(0,0,0,.08); transform: translateY(-2px) }
+      a { text-decoration:none }
+      .fade-enter-active,.fade-leave-active { transition: opacity .2s }
+      .fade-enter-from,.fade-leave-to { opacity: 0 }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+  </html>
